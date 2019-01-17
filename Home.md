@@ -1,0 +1,2 @@
+The objective of this game is to project and hit the balls on the small squares of matching colors. A player will get 2 chances to project each color ball. If the ball hits the correct target, the score gets increased by 1. A minimum score of 3 is required to go to the next level. Use the speed, angle and height options to adjust your throw and hit the 'Fire' button for action. 
+![](https://lh5.googleusercontent.com/TUdbr9B-ZQfKjcsIp2f11eJ9vy5b2Sly-t8Avfc_TxgAmL-a9ZWTas-dP8BFokX7kZ_0-3HjyiOeeLSMjRhcLLxJXgdu4xPF75YwyBkaEguUV4avvfho=w572)
